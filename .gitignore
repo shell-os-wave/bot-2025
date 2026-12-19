@@ -1,0 +1,5 @@
+# bot-2025 (shell-os-wave) local ignores
+target/
+*.swo
+Thumbs.db
+.idea/
